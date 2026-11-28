@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Forbind til e-Vaskeri",
+        "description": "Log ind med din Nortec e-Vaskeri e-mail og adgangskode.",
+        "data": {
+          "email": "E-mail",
+          "password": "Adgangskode"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Genautentificer e-Vaskeri",
+        "description": "Dine e-Vaskeri loginoplysninger er ikke længere gyldige. Indtast venligst din opdaterede e-mail og adgangskode.",
+        "data": {
+          "email": "E-mail",
+          "password": "Adgangskode"
+        }
+      },
+      "reconfigure": {
+        "title": "Omkonfigurer e-Vaskeri",
+        "description": "Opdater din e-Vaskeri e-mail og adgangskode.",
+        "data": {
+          "email": "E-mail",
+          "password": "Adgangskode"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunne ikke forbinde til e-Vaskeri serveren. Prøv igen.",
+      "invalid_auth": "Ugyldig e-mail eller adgangskode.",
+      "unknown": "Der opstod en uventet fejl."
+    },
+    "abort": {
+      "already_configured": "Denne e-Vaskeri konto er allerede konfigureret.",
+      "reauth_successful": "Genautentificering lykkedes.",
+      "reconfigure_successful": "Konfiguration opdateret.",
+      "unique_id_mismatch": "E-mailadressen stemmer ikke overens med den eksisterende konfiguration."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "e-Vaskeri opdateringsintervaller",
+        "description": "Indstil hvor ofte e-Vaskeri henter maskinstatus og øvrige data (reservationer, kalender, saldo, beskeder).",
+        "data": {
+          "live_scan_interval": "Opdateringsinterval for live maskinstatus (sekunder)",
+          "slow_scan_interval": "Opdateringsinterval for reservationer, kalender, saldo og beskeder (sekunder)"
+        }
+      }
+    }
+  }
+}

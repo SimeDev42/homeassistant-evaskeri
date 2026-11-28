@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to e-Vaskeri",
+        "description": "Sign in with your Nortec e-Vaskeri email and password.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate e-Vaskeri",
+        "description": "Your e-Vaskeri credentials are no longer valid. Please enter your updated email and password.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure e-Vaskeri",
+        "description": "Update your e-Vaskeri login email and password.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the e-Vaskeri server. Please try again.",
+      "invalid_auth": "Invalid email or password.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This e-Vaskeri account is already configured.",
+      "reauth_successful": "Re-authentication succeeded.",
+      "reconfigure_successful": "Configuration updated.",
+      "unique_id_mismatch": "The email does not match the existing configuration."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "e-Vaskeri Polling Options",
+        "description": "Configure how often e-Vaskeri polls live machine status and secondary data (bookings, calendar, balance, messages).",
+        "data": {
+          "live_scan_interval": "Live machine status interval (seconds)",
+          "slow_scan_interval": "Bookings, calendar, balance & messages interval (seconds)"
+        }
+      }
+    }
+  }
+}

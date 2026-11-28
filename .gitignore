@@ -1,0 +1,18 @@
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# Local raw API responses (may contain session tokens or personal info)
+*.raw.json
+raw_response*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# macOS / Editor
+.DS_Store
